@@ -1,6 +1,8 @@
-# Resseract
 
-Table of Content
+![logo-github](https://github.com/abistarun/resseract-lite/assets/7782937/4f29391e-0a77-4ac4-8290-29ed1e4953b8)
+
+## Table of Content
+
 * Introduction
 * Getting Started
 * Data Upload
