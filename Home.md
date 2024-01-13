@@ -22,7 +22,9 @@ Dive into your data interactively, slicing and dicing it to uncover hidden patte
 
 ## Table of Content
 
-* Getting Started
+* [Getting Started](https://github.com/abistarun/resseract-lite/wiki/Getting-Started)
+  * Installing Resseract Lite
+  * [Create your first dashboard](https://github.com/abistarun/resseract-lite/wiki/Getting-Started#create-your-first-dashboard)
 * License
 * Gallery / Demo
 * Data Upload
