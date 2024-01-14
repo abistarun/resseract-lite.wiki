@@ -1,6 +1,6 @@
-# Installing Resseract Lite
+## Installing Resseract Lite
 
-# Create your first dashboard
+## Create your first dashboard
 
 * Step 1: Upload Data
   * Download a sample CSV file from [here](https://raw.githubusercontent.com/IBM/employee-attrition-aif360/master/data/emp_attrition.csv)
