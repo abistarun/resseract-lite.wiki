@@ -25,8 +25,12 @@ Dive into your data interactively, slicing and dicing it to uncover hidden patte
 * [Getting Started](https://github.com/abistarun/resseract-lite/wiki/Getting-Started)
   * Installing Resseract Lite
   * [Create your first dashboard](https://github.com/abistarun/resseract-lite/wiki/Getting-Started#create-your-first-dashboard)
-* License
 * Gallery / Demo
+* [Data Upload](https://github.com/abistarun/resseract-lite/wiki/Data-Upload)
+  * [Supported Data Sources](https://github.com/abistarun/resseract-lite/wiki/Data-Upload#supported-data-sources)
+    * [CSV (Comma Seperated Values) Files](https://github.com/abistarun/resseract-lite/wiki/Data-Upload#csv-comma-seperated-values-files)
+  * [Adding Custom Columns](https://github.com/abistarun/resseract-lite/wiki/Data-Upload#adding-custom-columns)
+  * [Delete Data](https://github.com/abistarun/resseract-lite/wiki/Data-Upload#delete-data)
 * Data Upload
   * CSV Data Upload
   * Adding Custom Columns
@@ -41,11 +45,12 @@ Dive into your data interactively, slicing and dicing it to uncover hidden patte
   * Data Value Widget
   * Static Text Widget
   * Slice Widget
+* Dashboards
 * Slicing Data
 * Data Types
 * Expression Language
-* Dashboards
-* FAQs (What are we working on ?)
+* FAQs (What are we working on ?, What is max amount of data we support?)
 * Report a Issue
 * Buy me a coffee
 * Feedback
+* Social Media Links
