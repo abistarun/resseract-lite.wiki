@@ -1,4 +1,4 @@
-a pie chart is a circular graphical representation of data, divided into slices to show the proportion of each category or part in relation to the whole. Each slice represents a different category, and the size of each slice corresponds to the percentage or proportion of the total it represents. Pie charts are useful for providing a quick and visual way to understand the distribution of different components within a whole set of data.
+A pie chart is a circular graphical representation of data, divided into slices to show the proportion of each category or part in relation to the whole. Each slice represents a different category, and the size of each slice corresponds to the percentage or proportion of the total it represents. Pie charts are useful for providing a quick and visual way to understand the distribution of different components within a whole set of data.
 
 To add a Pie Chart in Resseract Lite follow these steps
 1. In the menu on the left, select `Pie Chart`
