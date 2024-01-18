@@ -26,3 +26,4 @@ To add a Slice Widget in Resseract Lite follow these steps
 
 User can change the configuration or the slice widget using `Configure Analysis`. For more details about the Analysis Configuration pipeline [refer this wiki](https://github.com/abistarun/resseract-lite/wiki/Widgets#group-by-analysis-configuration). For slice widget the group by column is the column selected and target is null i.e. we need only unique values in the selected column.  
 
+For other ways to slice data [refer this wiki](https://github.com/abistarun/resseract-lite/wiki/Widgets#slicing-data)
