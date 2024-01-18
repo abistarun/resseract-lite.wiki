@@ -67,7 +67,7 @@ In this step, data is loaded from the supported [Static or Dynamic data sources]
 The data loaded is now sliced using the slice expression (if provided). To slice data in widget, please follow the following steps
 1. From widget menu, click `Configure Analysis`
 2. Select the `Group By` analysis from the menu and add a `slice expression`
-3. Add a [slice expression](ADD LINK) as follows and click `Save`
+3. Add a [slice expression](https://github.com/abistarun/resseract-lite/wiki/Expression-Language) as follows and click `Save`
 
 For the above data, if the slice expression is `[Team] == "India"` the data will look like this.
 
@@ -96,7 +96,7 @@ For the above data, if group by column is `Player` and `Numerical Aggregation` i
 ```
 
 ### Step 4 : Evaluate Expression
-User also has an option to plot an [expression](ADD LINK) instead of Target Column. When an [expression](ADD LINK) is given, the same is plotted on the graph. **Note that if [expression](ADD LINK) is given, no other column can be used with it**
+User also has an option to plot an [expression](https://github.com/abistarun/resseract-lite/wiki/Expression-Language) instead of Target Column. When an [expression](https://github.com/abistarun/resseract-lite/wiki/Expression-Language) is given, the same is plotted on the graph. **Note that if [expression](https://github.com/abistarun/resseract-lite/wiki/Expression-Language) is given, no other column can be used with it**
 
 To add a expression please follow the given steps
 
@@ -104,7 +104,7 @@ To add a expression please follow the given steps
 2. Add `Expression`
 3. Click `Save`
 
-For the above data, if expression is `[Runs]/[Inning]`, a new column will be added with the result of [expression](ADD LINK).
+For the above data, if expression is `[Runs]/[Inning]`, a new column will be added with the result of [expression](https://github.com/abistarun/resseract-lite/wiki/Expression-Language).
 ```
 | Team         | Player     | Runs | Inning | Expression Result |
 |--------------|------------|------|--------|-------------------|
@@ -150,7 +150,7 @@ When data is sliced using analysis configuration it is a static slice and cannot
 </p>
 
 2. Select the `Group By` analysis from the menu and add a `slice expression`
-3. Add a [slice expression](ADD LINK) as follows and click `Save`
+3. Add a [slice expression](https://github.com/abistarun/resseract-lite/wiki/Expression-Language) as follows and click `Save`
 <p align="center">
   <img src="https://github.com/abistarun/resseract-lite/assets/7782937/639ca556-ba7e-4e9c-8c67-efe7e7900c16" alt="Slice Configure Analysis"/>
 </p>
