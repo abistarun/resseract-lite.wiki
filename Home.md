@@ -1,12 +1,12 @@
 
 ![logo-github](https://github.com/abistarun/resseract-lite/assets/7782937/4f29391e-0a77-4ac4-8290-29ed1e4953b8)
 
-**Resseract Lite: Effortlessly Explore Your Data**
+## Resseract Lite: Effortlessly Explore Your Data
 
 Bring your data to life with Resseract Lite, a powerful yet simple data visualization tool that makes it easy for anyone to uncover hidden insights. Resseract empowers you to craft stunning visualizations in minutes, ranging from bar charts and pie charts to geo maps and more, all without writing a single line of code. 
 Dive into your data interactively, slicing and dicing it to uncover hidden patterns and trends that might have otherwise gone unnoticed. We support diverse data sources, seamlessly integrating with CSV, Excel, and other common file formats to effortlessly align with your existing workflows. You can build custom dashboards, enabling you to track progress, present findings to stakeholders, and foster collaboration within your team. With a intuitive interface, Resseract welcomes users of all levels, from data novices to seasoned analysts.
 
-**Key Features**
+## Key Features
 
 * **Create stunning visualizations in minutes:** Build bar charts, pie charts, line charts, geo maps, and more with a few clicks—no coding required.
 * **Explore your data interactively:** Slice and dice your data to filter, zoom, and discover patterns you might have missed otherwise.
