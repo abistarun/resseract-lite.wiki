@@ -11,8 +11,31 @@ Resseract supports the following widgets
 * Static Text Widget
 * Slice Widget
 
-## Analysis Configuration
-When a widget is added on the backend the data is aggregated using the following pipeline.
+## Widget Structure
+
+A widget in Resseract Lite will look like the following
+![Widget](https://github.com/abistarun/resseract-lite/assets/7782937/02190aa1-bee8-42cf-a77d-0e1ca5899c94)
+
+**Move/Re-size Widget**
+
+The re-size handle can be used to move a widget across the dashboard Canvas. The widget can also re-sized using the ends of the widget.
+<p align="center">
+  <img src="https://github.com/abistarun/resseract-lite/assets/7782937/b69a6cd1-2581-4bde-b738-7a958e703b93" alt="Move Widget"/>
+</p>
+
+**Widget Menu**
+
+The Widget Menu has the following options:
+* **Refetch:** Used to re-fetch the data from backend and re-plot the data
+* **Configure Analysis:** This feature can be used to [configure the analysis](<ADD LINK>) used in the Widget
+* **Slice Targets:** This feature can be enable the widget to be used as a slice component for other widgets. More details about slicing data is given [here](<ADD LINK>)
+* **Export as CSV:** This option is used to export the data shown in the widget as a CSV
+* **Chart Options:** This option is used to modify the display option of the widget
+* **Full Screen:** This option is used to show the widget in full screen
+* **Delete Widget:** This option is used to delete the widget
+
+## Group By Analysis Configuration
+Resseract Lite supports different types of analysis. When a widget is added GroupBy Analysis is triggered on the backend to aggregate that data. This GroupBy Analysis follows a series of steps as given below.
 ```mermaid
 graph TD
     A[Load Data] --> B[Slice Data]
@@ -105,25 +128,26 @@ For the above data, if `Sort Ascending` is `FALSE`, the data will look as follow
 | India        | V Kohli    | 190  | 2      | 95                |
 ```
 
-## Widget Structure
+## Slicing Data
+Slicing data involves extracting or isolating a particular subset of information from a larger dataset based on specific criteria or conditions. This process allows users to focus on and analyze specific portions of the data rather than the entire dataset.
+You can slice data in Resseract Lite using one of the following ways.
+### 1. Slice using Slice Widget
+Please refer [Slice Widget](ADD LINK) for more details
 
-A widget in Resseract Lite will look like the following
-![Widget](https://github.com/abistarun/resseract-lite/assets/7782937/02190aa1-bee8-42cf-a77d-0e1ca5899c94)
+### 2. Slice using existing widget
+Certain widgets within Resseract Lite can function as a slicing source for other widgets. For example, if you have two bar graphs plotted, clicking on a bar in Widget 1 can be configured to act as a filter for Widget 2.
+To achieve this, follow the given steps  
+1. In the source widget, from widget menu, click `Slice Targets`
+2. Select the widget that you want to slice and click `Done`
+3. Now if you click on any data point in source widget, data in second widget will be sliced
 
-**Move/Re-size Widget**
 
-The re-size handle can be used to move a widget across the dashboard Canvas. The widget can also re-sized using the ends of the widget.
-<p align="center">
-  <img src="https://github.com/abistarun/resseract-lite/assets/7782937/b69a6cd1-2581-4bde-b738-7a958e703b93" alt="Move Widget"/>
-</p>
+### 3. Add Slice in Analysis Configuration
+When data is sliced using analysis configuration it is a static slice and cannot be changed on runtime. To add slice using analysis configuration follow the given steps
+1. From widget menu, click `Configure Analysis`
+![SliceTargets mov](https://github.com/abistarun/resseract-lite/assets/7782937/a6444fcb-aa8c-42a1-9db3-0b2a6cc18a2b)
 
-**Widget Menu**
+2. Select the `Group By` analysis from the menu and add a `slice expression`
+3. Add a [slice expression](ADD LINK) as follows and click `Save`
+![SliceConfigureAnalysis mov](https://github.com/abistarun/resseract-lite/assets/7782937/639ca556-ba7e-4e9c-8c67-efe7e7900c16)
 
-The Widget Menu has the following options:
-* **Refetch:** Used to re-fetch the data from backend and re-plot the data
-* **Configure Analysis:** This feature can be used to [configure the analysis](<ADD LINK>) used in the Widget
-* **Slice Targets:** This feature can be enable the widget to be used as a slice component for other widgets. More details about slicing data is given [here](<ADD LINK>)
-* **Export as CSV:** This option is used to export the data shown in the widget as a CSV
-* **Chart Options:** This option is used to modify the display option of the widget
-* **Full Screen:** This option is used to show the widget in full screen
-* **Delete Widget:** This option is used to delete the widget
