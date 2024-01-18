@@ -25,7 +25,7 @@ Dive into your data interactively, slicing and dicing it to uncover hidden patte
 * [Getting Started](https://github.com/abistarun/resseract-lite/wiki/Getting-Started)
   * Installing Resseract Lite
   * [Create your first dashboard](https://github.com/abistarun/resseract-lite/wiki/Getting-Started#create-your-first-dashboard)
-* Gallery / Demo
+* [Gallery](https://github.com/abistarun/resseract-lite/wiki/Gallery)
 * [Data Upload](https://github.com/abistarun/resseract-lite/wiki/Data-Upload)
   * [Supported Data Sources](https://github.com/abistarun/resseract-lite/wiki/Data-Upload#supported-data-sources)
     * [CSV (Comma Seperated Values) Files](https://github.com/abistarun/resseract-lite/wiki/Data-Upload#csv-comma-seperated-values-files)
