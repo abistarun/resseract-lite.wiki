@@ -4,11 +4,11 @@ To add a Geo Chart in Resseract Lite follow these steps
 1. In the menu on the left, select `Geo Map`
 2. Select the `Data Key` on which you want to plot this chart.
 3. Select `Map Type`. Feel free to [create an issue](https://github.com/abistarun/resseract-lite/issues/new) if you want us to add/support more maps.
-3. Select `Group By Axis (X)` from the given list which has contains country/state names as per [below list](ADD LINK). This data will be grouped uniquely and appear on the X Axis 
-4. You can add either columns or expression on the Y Axis
-    * Select `Value Columns` from the list. Data from these columns will be aggregated and appear on the Y Axis
+3. Select `Group By Axis (X)` from the given list which has contains country/state names as per [below list](https://github.com/abistarun/resseract-lite/wiki/Geo-Map-Chart#supported-maps). 
+4. You can add either columns or expression on the map
+    * Select `Value Columns` from the list. Data from these columns will be aggregated and appear on the map
     * (OR)
-    * Add a [expression](https://github.com/abistarun/resseract-lite/wiki/Expression-Language). The output of this expression would be plotted on Y Axis.
+    * Add a [expression](https://github.com/abistarun/resseract-lite/wiki/Expression-Language). The output of this expression would be plotted on map.
 
 <p align="center">
   <img src="https://github.com/abistarun/resseract-lite/assets/7782937/76433121-b951-481b-99a4-a7e37d4649d1" alt="GeoMap Chart">
