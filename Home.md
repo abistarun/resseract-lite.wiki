@@ -31,19 +31,14 @@ Dive into your data interactively, slicing and dicing it to uncover hidden patte
     * [CSV (Comma Seperated Values) Files](https://github.com/abistarun/resseract-lite/wiki/Data-Upload#csv-comma-seperated-values-files)
   * [Adding Custom Columns](https://github.com/abistarun/resseract-lite/wiki/Data-Upload#adding-custom-columns)
   * [Delete Data](https://github.com/abistarun/resseract-lite/wiki/Data-Upload#delete-data)
-* Data Upload
-  * CSV Data Upload
-  * Adding Custom Columns
-  * Delete Data
-* Widgets
-  * Bar Chart
-  * Pie Chart
-  * Line Chart
-  * Geo Map Chart
-  * Data Table
-  * Gauge / Dial Chart
-  * Data Value Widget
-  * Static Text Widget
+* [Widgets]
+  * [Bar Chart](https://github.com/abistarun/resseract-lite/wiki/Bar-Chart)
+  * [Line Chart](https://github.com/abistarun/resseract-lite/wiki/Line-Chart)
+  * [Pie Chart](https://github.com/abistarun/resseract-lite/wiki/Pie-Chart)
+  * [Geo Map Chart](https://github.com/abistarun/resseract-lite/wiki/Geo-Map-Chart)
+  * [Data Table](https://github.com/abistarun/resseract-lite/wiki/Data-Table)
+  * [Dial Chart](https://github.com/abistarun/resseract-lite/wiki/Dial-Chart)
+  * [Data Value Widget](https://github.com/abistarun/resseract-lite/wiki/Data-Value-Widget)
   * Slice Widget
 * Dashboards
 * Slicing Data
