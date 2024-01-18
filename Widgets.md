@@ -1,15 +1,15 @@
 In Resseract Lite, widgets serve the purpose of crafting dashboards that can be saved for monitoring crucial metrics, sharing outcomes with stakeholders, and facilitating collaboration within your team. 
 
 Resseract supports the following widgets
-* Bar Chart
-* Pie Chart
-* Line Chart
-* Geo Map Chart
-* Data Table
-* Gauge / Dial Chart
-* Data Value Widget
-* Static Text Widget
-* Slice Widget
+* [Widgets](https://github.com/abistarun/resseract-lite/wiki/Widgets)
+* [Bar Chart](https://github.com/abistarun/resseract-lite/wiki/Bar-Chart)
+* [Line Chart](https://github.com/abistarun/resseract-lite/wiki/Line-Chart)
+* [Pie Chart](https://github.com/abistarun/resseract-lite/wiki/Pie-Chart)
+* [Geo Map Chart](https://github.com/abistarun/resseract-lite/wiki/Geo-Map-Chart)
+* [Data Table](https://github.com/abistarun/resseract-lite/wiki/Data-Table)
+* [Dial Chart](https://github.com/abistarun/resseract-lite/wiki/Dial-Chart)
+* [Data Value Widget](https://github.com/abistarun/resseract-lite/wiki/Data-Value-Widget)
+* [Slice Widget](https://github.com/abistarun/resseract-lite/wiki/Slice-Widget)
 
 ## Widget Structure
 
@@ -27,8 +27,8 @@ The re-size handle can be used to move a widget across the dashboard Canvas. The
 
 The Widget Menu has the following options:
 * **Refetch:** Used to re-fetch the data from backend and re-plot the data
-* **Configure Analysis:** This feature can be used to [configure the analysis](<ADD LINK>) used in the Widget
-* **Slice Targets:** This feature can be enable the widget to be used as a slice component for other widgets. More details about slicing data is given [here](<ADD LINK>)
+* **Configure Analysis:** This feature can be used to [configure the analysis](https://github.com/abistarun/resseract-lite/wiki/Widgets#group-by-analysis-configuration) used in the Widget
+* **Slice Targets:** This feature can be enable the widget to be used as a slice component for other widgets. More details about slicing data is given [here](https://github.com/abistarun/resseract-lite/wiki/Widgets#slicing-data)
 * **Export as CSV:** This option is used to export the data shown in the widget as a CSV
 * **Chart Options:** This option is used to modify the display option of the widget
 * **Full Screen:** This option is used to show the widget in full screen
@@ -47,7 +47,7 @@ graph TD
 
 ### Step 1 : Load Data
 
-In this step, data is loaded from the supported [Static or Dynamic data sources](<ADD LINK>). Refer [Data Upload](ADD LINK) section on how to upload data. Let us consider an example where data is loaded as follows.
+In this step, data is loaded from the supported [Static or Dynamic data sources](https://github.com/abistarun/resseract-lite/wiki/Data-Upload#supported-data-sources). Refer [Data Upload](https://github.com/abistarun/resseract-lite/wiki/Data-Upload) section on how to upload data. Let us consider an example where data is loaded as follows.
 ```
 | Team         | Player     | Runs | Inning |
 |--------------|------------|------|--------|
@@ -132,7 +132,7 @@ For the above data, if `Sort Ascending` is `FALSE`, the data will look as follow
 Slicing data involves extracting or isolating a particular subset of information from a larger dataset based on specific criteria or conditions. This process allows users to focus on and analyze specific portions of the data rather than the entire dataset.
 You can slice data in Resseract Lite using one of the following ways.
 ### 1. Slice using Slice Widget
-Please refer [Slice Widget](ADD LINK) for more details
+Please refer [Slice Widget](https://github.com/abistarun/resseract-lite/wiki/Slice-Widget) for more details
 
 ### 2. Slice using existing widget
 Certain widgets within Resseract Lite can function as a slicing source for other widgets. For example, if you have two bar graphs plotted, clicking on a bar in Widget 1 can be configured to act as a filter for Widget 2.
