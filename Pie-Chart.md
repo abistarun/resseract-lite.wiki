@@ -4,7 +4,7 @@ To add a Pie Chart in Resseract Lite follow these steps
 1. In the menu on the left, select `Pie Chart`
 2. Select the `Data Key` on which you want to plot this chart.
 3. Select `Group By Axis (X)` from the given list. This data will be grouped uniquely and appear as pie slices 
-4. You can add either columns or expression on the Y Axis
+4. You can add either columns or expression as the Y Axis
     * Select `Value Columns` from the list. Data from these columns will be aggregated will appear as size of corresponding pie
     * (OR)
     * Add a [expression](https://github.com/abistarun/resseract-lite/wiki/Expression-Language). The output of this expression would appear as size of corresponding pie
