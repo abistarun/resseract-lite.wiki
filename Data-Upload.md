@@ -16,7 +16,7 @@ Resseract supports ability to upload CSV files. Process to upload these files ar
 3. Under source select `CSV` and click Next
 4. Upload the downloaded file and click Next
 5. Type a `data key` which will a identifier for the data
-6. Resseract Lite will automatically populate [data types](ADD LINK) for columns within the data. You can review them and change as per your need and click Next 
+6. Resseract Lite will automatically populate [data types](https://github.com/abistarun/resseract-lite/wiki/Expression-Language#data-types) for columns within the data. You can review them and change as per your need and click Next 
 7. Data should be uploaded successfully
 
 <p align="center">
@@ -25,7 +25,7 @@ Resseract supports ability to upload CSV files. Process to upload these files ar
 
 ## Adding Custom Columns
 
-Resseract Lite supports the ability to add custom columns using expressions. For details of the expression, please refer to the [Expression Language](<ADD LINK>) section.
+Resseract Lite supports the ability to add custom columns using expressions. For details of the expression, please refer to the [Expression Language](https://github.com/abistarun/resseract-lite/wiki/Expression-Language#data-types) section.
 
 For example, assume your data has a column called `Marks` for students, and you need to add a column called `Status` with values `Pass` or `Fail`. To do this, you can add a column called `Status` with an expression like `if([Marks] > 35, "Pass", "Fail")`.
 
