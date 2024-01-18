@@ -145,9 +145,13 @@ To achieve this, follow the given steps
 ### 3. Add Slice in Analysis Configuration
 When data is sliced using analysis configuration it is a static slice and cannot be changed on runtime. To add slice using analysis configuration follow the given steps
 1. From widget menu, click `Configure Analysis`
-![SliceTargets mov](https://github.com/abistarun/resseract-lite/assets/7782937/a6444fcb-aa8c-42a1-9db3-0b2a6cc18a2b)
+<p align="center">
+  <img src="https://github.com/abistarun/resseract-lite/assets/7782937/a6444fcb-aa8c-42a1-9db3-0b2a6cc18a2b" alt="Slice Targets"/>
+</p>
 
 2. Select the `Group By` analysis from the menu and add a `slice expression`
 3. Add a [slice expression](ADD LINK) as follows and click `Save`
-![SliceConfigureAnalysis mov](https://github.com/abistarun/resseract-lite/assets/7782937/639ca556-ba7e-4e9c-8c67-efe7e7900c16)
+<p align="center">
+  <img src="https://github.com/abistarun/resseract-lite/assets/7782937/639ca556-ba7e-4e9c-8c67-efe7e7900c16" alt="Slice Configure Analysis"/>
+</p>
 
