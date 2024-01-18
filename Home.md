@@ -11,7 +11,7 @@ Dive into your data interactively, slicing and dicing it to uncover hidden patte
 * **Create stunning visualizations in minutes:** Build bar charts, pie charts, line charts, geo maps, and more with a few clicks—no coding required.
 * **Explore your data interactively:** Slice and dice your data to filter, zoom, and discover patterns you might have missed otherwise.
 * **Intelligence built in:** Resseract has the ability to understand your data to identify types and present insights on what might be important
-* **Support for diverse data sources:** Load data from CSV, Excel, and other common file types to seamlessly integrate with your existing workflows. For list of supported file types please refer <ADD LINK>
+* **Support for diverse data sources:** Load data from CSV, Excel, and other common file types to seamlessly integrate with your existing workflows. For list of supported file types [please refer this](https://github.com/abistarun/resseract-lite/wiki/Data-Upload#supported-data-sources)
 * **Save and share your findings:** Create custom dashboards to track key metrics, present results to stakeholders, and collaborate with your team.
 * **Intuitive interface:** Designed for users of all levels, from data novices to experienced analysts.
 
