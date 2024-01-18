@@ -31,7 +31,7 @@ Dive into your data interactively, slicing and dicing it to uncover hidden patte
     * [CSV (Comma Seperated Values) Files](https://github.com/abistarun/resseract-lite/wiki/Data-Upload#csv-comma-seperated-values-files)
   * [Adding Custom Columns](https://github.com/abistarun/resseract-lite/wiki/Data-Upload#adding-custom-columns)
   * [Delete Data](https://github.com/abistarun/resseract-lite/wiki/Data-Upload#delete-data)
-* [Widgets]
+* [Widgets](https://github.com/abistarun/resseract-lite/wiki/Widgets)
   * [Bar Chart](https://github.com/abistarun/resseract-lite/wiki/Bar-Chart)
   * [Line Chart](https://github.com/abistarun/resseract-lite/wiki/Line-Chart)
   * [Pie Chart](https://github.com/abistarun/resseract-lite/wiki/Pie-Chart)
