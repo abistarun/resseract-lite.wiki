@@ -41,8 +41,7 @@ Dive into your data interactively, slicing and dicing it to uncover hidden patte
   * [Data Value Widget](https://github.com/abistarun/resseract-lite/wiki/Data-Value-Widget)
   * [Slice Widget](https://github.com/abistarun/resseract-lite/wiki/Slice-Widget)
 * [Dashboard](https://github.com/abistarun/resseract-lite/wiki/Dashboard)
-* Data Types
-* Expression Language
+* [Expression Language](https://github.com/abistarun/resseract-lite/wiki/Expression-Language)
 * FAQs (What are we working on ?, What is max amount of data we support?)
 * Report a Issue
 * Buy me a coffee
