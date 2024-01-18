@@ -40,8 +40,7 @@ Dive into your data interactively, slicing and dicing it to uncover hidden patte
   * [Dial Chart](https://github.com/abistarun/resseract-lite/wiki/Dial-Chart)
   * [Data Value Widget](https://github.com/abistarun/resseract-lite/wiki/Data-Value-Widget)
   * [Slice Widget](https://github.com/abistarun/resseract-lite/wiki/Slice-Widget)
-* Dashboards
-* Slicing Data
+* [Dashboard](https://github.com/abistarun/resseract-lite/wiki/Dashboard)
 * Data Types
 * Expression Language
 * FAQs (What are we working on ?, What is max amount of data we support?)
