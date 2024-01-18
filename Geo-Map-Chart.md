@@ -25,4 +25,4 @@ For more details how to configure the widget please refer [this page](https://gi
 | WORLD    | World Map of Countries        | Data on X Axis should contain values like `United States of America` ,  `India` ,  `Russia` , etc. |
 | US       | Map of States of US & Cananda | Data on X Axis should contain values like `New Mexico` ,  `New York` ,  `Washington` , etc. |
 
-Feel free to [create an issue](https://github.com/abistarun/resseract-lite/issues/new) if you want us to add/support more maps.
+[create an issue](https://github.com/abistarun/resseract-lite/issues/new) if you want us to add/support more maps.
