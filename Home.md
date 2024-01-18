@@ -39,7 +39,7 @@ Dive into your data interactively, slicing and dicing it to uncover hidden patte
   * [Data Table](https://github.com/abistarun/resseract-lite/wiki/Data-Table)
   * [Dial Chart](https://github.com/abistarun/resseract-lite/wiki/Dial-Chart)
   * [Data Value Widget](https://github.com/abistarun/resseract-lite/wiki/Data-Value-Widget)
-  * Slice Widget
+  * [Slice Widget](https://github.com/abistarun/resseract-lite/wiki/Slice-Widget)
 * Dashboards
 * Slicing Data
 * Data Types
