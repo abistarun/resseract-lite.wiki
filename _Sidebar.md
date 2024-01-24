@@ -1,5 +1,5 @@
 * [Getting Started](https://github.com/abistarun/resseract-lite/wiki/Getting-Started)
-  * Installing Resseract Lite
+  * [Installing Resseract Lite](https://github.com/abistarun/resseract-lite/wiki/Getting-Started#installing-resseract-lite)
   * [Create your first dashboard](https://github.com/abistarun/resseract-lite/wiki/Getting-Started#create-your-first-dashboard)
 * [Gallery](https://github.com/abistarun/resseract-lite/wiki/Gallery)
 * [Data Upload](https://github.com/abistarun/resseract-lite/wiki/Data-Upload)
