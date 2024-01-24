@@ -1,4 +1,14 @@
 ## Installing Resseract Lite
+1. Get the latest release of Resseract Lite from [our releases page](https://github.com/abistarun/resseract-lite/releases)
+2. Unzip the folder
+3. Go to the unzipped folder and Run the executable as per your system
+   * Windows : Double click on `run-resseract.bat` or open cmd and run `run-resseract.bat`
+   * Linux/Mac : Double click on `run-resseract.sh` or open terminal and run `sh run-resseract.sh`
+4. Once the application starts you can access resseract lite at [http://localhost:8242/canvas](http://localhost:8242/canvas)
+
+**If you face any issue, [file a ticket here](https://github.com/abistarun/resseract-lite/issues/new) and we will get back to you at the earliest**
+
+***
 
 ## Create your first dashboard
 
