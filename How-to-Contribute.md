@@ -1,7 +1,6 @@
 ## Step 1: Choose a issue
 
-Choose a issue from the following list to get started
-https://github.com/abistarun/resseract-lite/labels/good%20first%20issue
+Choose a issue [from this list](https://github.com/abistarun/resseract-lite/labels/good%20first%20issue) to get started
 
 ## Step 2: Dev Environment Setup
 
