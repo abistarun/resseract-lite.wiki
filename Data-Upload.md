@@ -41,6 +41,20 @@ Steps:
   <img src="https://github.com/abistarun/resseract-lite/assets/7782937/f12ebc58-3608-4137-8bfd-b9d44d86fcec" alt="Add Column"/>
 </p>
 
+## Data Summary
+
+You can view data summary of the data uploaded to understand the data better.
+
+Steps:
+1. In the menu on the left, select `Manage Data` under Data
+2. Against the mentioned `Data Key`, click on `Data Summary`
+3. View Data Summary and Column Statistics
+
+<p align="center">
+  <img width="49%" src="https://github.com/abistarun/resseract-lite/assets/7782937/e96037be-9594-4344-87d5-9385ebec35f0" alt="Data Summary 1"/>
+<img width="49%" src="https://github.com/abistarun/resseract-lite/assets/7782937/79a5ac4c-18e4-4cc8-9225-4a4b693982fd" alt="Data Summary 2"/>
+</p>
+
 ## Delete Data
 
 To delete data uploaded, please follow the following steps.
